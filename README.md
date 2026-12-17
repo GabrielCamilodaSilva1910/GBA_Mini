@@ -23,7 +23,7 @@ O objetivo deste projeto é implementar um emulador de Game Boy Advance em C++ m
 > Como o executável não é assinado digitalmente, o Windows SmartScreen pode mostrar o aviso "O Windows protegeu seu PC". Clique em **Mais informações → Executar assim mesmo**.
 
 <p align="center">
-  <img width="720" height="480" alt="image" src="https://github.com/user-attachments/assets/da5ef889-cb8d-4f8c-b9dd-9c85fe179660" />
+  <img width="720" height="480" alt="image" src="https://github.com/user-attachments/assets/c6e9a2b3-ed92-4911-8546-6acd9972e308" />
 </p>
 
 ## Como Compilar (Windows / MSYS2 UCRT64)
