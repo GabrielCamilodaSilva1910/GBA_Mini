@@ -1,0 +1,25 @@
+# Pacote de desenvolvimento do SDL2 (baixado à parte, não faz parte do projeto)
+SDL2/
+
+# Arquivos gerados pela compilação
+*.exe
+*.o
+*.obj
+
+# DLLs não são mais necessárias (o SDL2 é linkado estaticamente)
+*.dll
+
+# ROMs e saves: nunca versionar jogos
+*.gba
+*.sav
+
+# Editores e IDEs (guardam caminhos absolutos do seu computador)
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Pacotes e compactados
+*.zip
+*.rar
+*.7z
